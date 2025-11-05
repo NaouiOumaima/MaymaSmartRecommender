@@ -1,0 +1,174 @@
+[
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.DebugController",
+    "Method": "GetDataStatus",
+    "RelativePath": "api/Debug/data-status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.DebugController",
+    "Method": "ForceTrainWithDebug",
+    "RelativePath": "api/Debug/force-train",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.ParfumsController",
+    "Method": "GetAll",
+    "RelativePath": "api/Parfums",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.ParfumsController",
+    "Method": "Create",
+    "RelativePath": "api/Parfums",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "parfum",
+        "Type": "MaymaSmartRecommender.Models.Parfum",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.ParfumsController",
+    "Method": "GetById",
+    "RelativePath": "api/Parfums/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.ParfumsController",
+    "Method": "Search",
+    "RelativePath": "api/Parfums/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "query",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.RecommendationController",
+    "Method": "GetCollaborativeRecommendations",
+    "RelativePath": "api/Recommendation/collaborative/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "topK",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.RecommendationController",
+    "Method": "GetContentBasedRecommendations",
+    "RelativePath": "api/Recommendation/content-based",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MaymaSmartRecommender.Models.RecommendationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.RecommendationController",
+    "Method": "GetModelStatus",
+    "RelativePath": "api/Recommendation/model-status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.RecommendationController",
+    "Method": "AddRating",
+    "RelativePath": "api/Recommendation/rating",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rating",
+        "Type": "MaymaSmartRecommender.Models.Rating",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.RecommendationController",
+    "Method": "TrainModel",
+    "RelativePath": "api/Recommendation/train",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[MaymaSmartRecommender.WeatherForecast, MaymaSmartRecommender, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

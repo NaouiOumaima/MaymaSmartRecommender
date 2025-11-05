@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "TnaXxsUwxGNAvovDZNAR5HMqoeRfjU5x8p/X/s4+M3s=",
+  "Source": "MaymaSmartRecommender",
+  "BasePath": "_content/MaymaSmartRecommender",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

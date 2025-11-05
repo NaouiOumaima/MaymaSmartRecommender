@@ -1,82 +1,84 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using MaymaSmartRecommender.Models;
+using MaymaSmartRecommender.Services;
 using Microsoft.AspNetCore.Mvc;
 
 namespace MaymaSmartRecommender.Controllers
 {
-    public class ParfumController : Controller
+    [ApiController]
+    [Route("api/[controller]")]
+    public class ParfumsController : ControllerBase
     {
-        // GET: ParfumController
-        public ActionResult Index()
+        private readonly IParfumService _parfumService;
+
+        public ParfumsController(IParfumService parfumService)
         {
-            return View();
+            _parfumService = parfumService;
         }
 
-        // GET: ParfumController/Details/5
-        public ActionResult Details(int id)
-        {
-            return View();
-        }
 
-        // GET: ParfumController/Create
-        public ActionResult Create()
-        {
-            return View();
-        }
-
-        // POST: ParfumController/Create
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult Create(IFormCollection collection)
+        //// GET /api/Parfums - Liste tous les parfums (ParfumService → Parfum Model)
+        [HttpGet]
+        public async Task<IActionResult> GetAll()
         {
             try
             {
-                return RedirectToAction(nameof(Index));
+                var parfums = await _parfumService.GetAllParfumsAsync();
+                return Ok(parfums);
             }
-            catch
+            catch (Exception ex)
             {
-                return View();
+                return StatusCode(500, $"Erreur: {ex.Message}");
             }
         }
 
-        // GET: ParfumController/Edit/5
-        public ActionResult Edit(int id)
-        {
-            return View();
-        }
 
-        // POST: ParfumController/Edit/5
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult Edit(int id, IFormCollection collection)
+        //// GET /api/Parfums/{id} - Parfum par ID (ParfumService → Parfum Model) 
+        [HttpGet("{id}")]
+        public async Task<IActionResult> GetById(string id)
         {
             try
             {
-                return RedirectToAction(nameof(Index));
+                var parfum = await _parfumService.GetParfumByIdAsync(id);
+                if (parfum == null)
+                    return NotFound($"Parfum avec ID {id} non trouvé");
+
+                return Ok(parfum);
             }
-            catch
+            catch (Exception ex)
             {
-                return View();
+                return StatusCode(500, $"Erreur: {ex.Message}");
             }
         }
 
-        // GET: ParfumController/Delete/5
-        public ActionResult Delete(int id)
-        {
-            return View();
-        }
 
-        // POST: ParfumController/Delete/5
+        /// POST /api/Parfums - Crée un parfum (ParfumService → Parfum Model)
         [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult Delete(int id, IFormCollection collection)
+        public async Task<IActionResult> Create([FromBody] Parfum parfum)
         {
             try
             {
-                return RedirectToAction(nameof(Index));
+                var created = await _parfumService.CreateParfumAsync(parfum);
+                return CreatedAtAction(nameof(GetById), new { id = created.Id }, created);
             }
-            catch
+            catch (Exception ex)
             {
-                return View();
+                return StatusCode(500, $"Erreur création: {ex.Message}");
+            }
+        }
+
+
+        //// GET /api/Parfums/search - Recherche parfums (ParfumService → Parfum Model + MongoDB)
+        [HttpGet("search")]
+        public async Task<IActionResult> Search([FromQuery] string query)
+        {
+            try
+            {
+                var parfums = await _parfumService.SearchParfumsAsync(query);
+                return Ok(parfums);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Erreur recherche: {ex.Message}");
             }
         }
     }

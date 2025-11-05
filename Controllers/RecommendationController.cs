@@ -1,83 +1,96 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using MaymaSmartRecommender.Models;
+using MaymaSmartRecommender.Services;
 using Microsoft.AspNetCore.Mvc;
 
 namespace MaymaSmartRecommender.Controllers
 {
-    public class RecommendationController : Controller
+    [ApiController]
+    [Route("api/[controller]")]
+    public class RecommendationController : ControllerBase
     {
-        // GET: RecommendationController
-        public ActionResult Index()
+        private readonly IMLService _mlService;
+
+        public RecommendationController(IMLService mlService)
         {
-            return View();
+            _mlService = mlService;
         }
 
-        // GET: RecommendationController/Details/5
-        public ActionResult Details(int id)
+
+        // POST /api/Recommendation/train - Entraîne modèle IA (MLService → Rating Model + ML.NET)
+        [HttpPost("train")]
+        public async Task<IActionResult> TrainModel()
         {
-            return View();
+            var result = await _mlService.TrainModelAsync();
+
+            if (result)
+            {
+                return Ok(new { message = "Modèle entraîné avec succès!" });
+            }
+            else
+            {
+                return BadRequest(new { message = "Échec de l'entraînement. Vérifiez les données." });
+            }
         }
 
-        // GET: RecommendationController/Create
-        public ActionResult Create()
+
+        // GET /api/Recommendation/collaborative/{userId} - Recommandations IA (MLService → Parfum Model + ML.NET)
+        [HttpGet("collaborative/{userId}")]
+        public async Task<IActionResult> GetCollaborativeRecommendations(string userId, [FromQuery] int topK = 5)
         {
-            return View();
+            if (!_mlService.IsModelTrained())
+            {
+                return BadRequest(new { message = "Modèle non entraîné. Entraînez d'abord le modèle." });
+            }
+
+            var recommendations = await _mlService.GetRecommendationsAsync(userId, topK);
+            return Ok(new
+            {
+                userId = userId,
+                recommendations = recommendations,
+                count = recommendations.Count
+            });
         }
 
-        // POST: RecommendationController/Create
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult Create(IFormCollection collection)
+
+        // POST /api/Recommendation/content-based - Recommandations par contenu (MLService → Parfum Model + RecommendationRequest)
+        [HttpPost("content-based")]
+        public async Task<IActionResult> GetContentBasedRecommendations([FromBody] RecommendationRequest request)
+        {
+            var recommendations = await _mlService.GetContentBasedRecommendationsAsync(request);
+            return Ok(new
+            {
+                criteria = request,
+                recommendations = recommendations,
+                count = recommendations.Count
+            });
+        }
+
+
+        //// POST /api/Recommendation/rating - Ajoute évaluation (MLService → Rating Model)
+        [HttpPost("rating")]
+        public async Task<IActionResult> AddRating([FromBody] Rating rating)
         {
             try
             {
-                return RedirectToAction(nameof(Index));
+                await _mlService.AddOrUpdateRatingAsync(rating.UserId, rating.ParfumId, rating.Note);
+                return Ok(new { message = "Évaluation enregistrée avec succès!" });
             }
-            catch
+            catch (Exception ex)
             {
-                return View();
+                return BadRequest($"Erreur lors de l'enregistrement: {ex.Message}");
             }
         }
 
-        // GET: RecommendationController/Edit/5
-        public ActionResult Edit(int id)
-        {
-            return View();
-        }
 
-        // POST: RecommendationController/Edit/5
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult Edit(int id, IFormCollection collection)
+        //// GET /api/Recommendation/model-status - Statut modèle (MLService)
+        [HttpGet("model-status")]
+        public IActionResult GetModelStatus()
         {
-            try
+            return Ok(new
             {
-                return RedirectToAction(nameof(Index));
-            }
-            catch
-            {
-                return View();
-            }
-        }
-
-        // GET: RecommendationController/Delete/5
-        public ActionResult Delete(int id)
-        {
-            return View();
-        }
-
-        // POST: RecommendationController/Delete/5
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult Delete(int id, IFormCollection collection)
-        {
-            try
-            {
-                return RedirectToAction(nameof(Index));
-            }
-            catch
-            {
-                return View();
-            }
+                isTrained = _mlService.IsModelTrained(),
+                timestamp = DateTime.UtcNow
+            });
         }
     }
 }
