@@ -1,0 +1,6 @@
+@MaymaSmartRecommender_HostAddress = http://localhost:5196
+
+GET {{MaymaSmartRecommender_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
