@@ -63,8 +63,50 @@
   },
   {
     "ContainingType": "MaymaSmartRecommender.Controllers.ParfumsController",
+    "Method": "GetParfumDetail",
+    "RelativePath": "api/Parfums/{id}/detail",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.ParfumsController",
+    "Method": "GetAllParfumsList",
+    "RelativePath": "api/Parfums/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.ParfumsController",
     "Method": "Search",
     "RelativePath": "api/Parfums/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "query",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.ParfumsController",
+    "Method": "SearchParfumsList",
+    "RelativePath": "api/Parfums/search/list",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -148,6 +190,32 @@
     "IsController": true,
     "Order": 0,
     "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.StatsController",
+    "Method": "GetDashboardStats",
+    "RelativePath": "api/Stats/dashboard",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaymaSmartRecommender.Controllers.StatsController",
+    "Method": "GetUserProfile",
+    "RelativePath": "api/Stats/user/{userId}/profile",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
     "ReturnTypes": []
   },
   {

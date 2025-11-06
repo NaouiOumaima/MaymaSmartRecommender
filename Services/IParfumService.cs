@@ -1,4 +1,5 @@
-﻿using MaymaSmartRecommender.Models;
+﻿using MaymaSmartRecommender.DTOs;
+using MaymaSmartRecommender.Models;
 
 namespace MaymaSmartRecommender.Services
 {
@@ -16,5 +17,10 @@ namespace MaymaSmartRecommender.Services
 
         //// Recherche dans nom, marque, catégories - Pour la barre de recherche
         Task<List<Parfum>> SearchParfumsAsync(string query);
+
+
+        Task<ParfumDetailDto?> GetParfumDetailAsync(string id);
+        Task<List<ParfumListDto>> GetAllParfumsListAsync();
+        Task<List<ParfumListDto>> SearchParfumsListAsync(string query);
     }
 }

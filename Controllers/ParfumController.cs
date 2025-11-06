@@ -81,5 +81,59 @@ namespace MaymaSmartRecommender.Controllers
                 return StatusCode(500, $"Erreur recherche: {ex.Message}");
             }
         }
+
+        [HttpGet("list")]
+        public async Task<IActionResult> GetAllParfumsList()
+        {
+            try
+            {
+                var parfums = await _parfumService.GetAllParfumsListAsync();
+                return Ok(new
+                {
+                    count = parfums.Count,
+                    parfums = parfums
+                });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Erreur: {ex.Message}");
+            }
+        }
+
+        [HttpGet("{id}/detail")]
+        public async Task<IActionResult> GetParfumDetail(string id)
+        {
+            try
+            {
+                var parfum = await _parfumService.GetParfumDetailAsync(id);
+                if (parfum == null)
+                    return NotFound($"Parfum avec ID {id} non trouvé");
+
+                return Ok(parfum);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Erreur: {ex.Message}");
+            }
+        }
+
+        [HttpGet("search/list")]
+        public async Task<IActionResult> SearchParfumsList([FromQuery] string query)
+        {
+            try
+            {
+                var parfums = await _parfumService.SearchParfumsListAsync(query);
+                return Ok(new
+                {
+                    query = query,
+                    count = parfums.Count,
+                    parfums = parfums
+                });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Erreur recherche: {ex.Message}");
+            }
+        }
     }
 }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MaymaSmartRecommender")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6b9f19f2be84a2744ec362e923625d967e0ffdea")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a43f49368c6af44bed171101ce6dc869a543f709")]
 [assembly: System.Reflection.AssemblyProductAttribute("MaymaSmartRecommender")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MaymaSmartRecommender")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

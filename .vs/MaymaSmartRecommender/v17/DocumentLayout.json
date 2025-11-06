@@ -3,20 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|c:\\users\\mayma\\desktop\\ia learning\\maymasmartrecommender\\maymasmartrecommender\\services\\imlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|solutionrelative:services\\imlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|c:\\users\\mayma\\desktop\\ia learning\\maymasmartrecommender\\maymasmartrecommender\\services\\parfumservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|solutionrelative:services\\parfumservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|c:\\users\\mayma\\desktop\\ia learning\\maymasmartrecommender\\maymasmartrecommender\\controllers\\statscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|solutionrelative:controllers\\statscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|c:\\users\\mayma\\desktop\\ia learning\\maymasmartrecommender\\maymasmartrecommender\\services\\mlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|solutionrelative:services\\mlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|c:\\users\\mayma\\desktop\\ia learning\\maymasmartrecommender\\maymasmartrecommender\\controllers\\parfumcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|solutionrelative:controllers\\parfumcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|c:\\users\\mayma\\desktop\\ia learning\\maymasmartrecommender\\maymasmartrecommender\\services\\iparfumservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|solutionrelative:services\\iparfumservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|c:\\users\\mayma\\desktop\\ia learning\\maymasmartrecommender\\maymasmartrecommender\\services\\mlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|solutionrelative:services\\mlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|c:\\users\\mayma\\desktop\\ia learning\\maymasmartrecommender\\maymasmartrecommender\\dtos\\parfumlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|solutionrelative:dtos\\parfumlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|c:\\users\\mayma\\desktop\\ia learning\\maymasmartrecommender\\maymasmartrecommender\\dtos\\parfumdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7648F6F9-9343-475F-9B1E-E1826067D968}|MaymaSmartRecommender.csproj|solutionrelative:dtos\\parfumdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,47 +38,8 @@
       "DocumentGroups": [
         {
           "DockedHeight": 514,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 6,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ParfumService.cs",
-              "DocumentMoniker": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Services\\ParfumService.cs",
-              "RelativeDocumentMoniker": "Services\\ParfumService.cs",
-              "ToolTip": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Services\\ParfumService.cs",
-              "RelativeToolTip": "Services\\ParfumService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T21:39:19.836Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IParfumService.cs",
-              "DocumentMoniker": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Services\\IParfumService.cs",
-              "RelativeDocumentMoniker": "Services\\IParfumService.cs",
-              "ToolTip": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Services\\IParfumService.cs",
-              "RelativeToolTip": "Services\\IParfumService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T21:39:17.483Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "IMLService.cs",
-              "DocumentMoniker": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Services\\IMLService.cs",
-              "RelativeDocumentMoniker": "Services\\IMLService.cs",
-              "ToolTip": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Services\\IMLService.cs",
-              "RelativeToolTip": "Services\\IMLService.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBwAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T21:31:40.54Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
@@ -77,15 +50,93 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "MLService.cs",
               "DocumentMoniker": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Services\\MLService.cs",
               "RelativeDocumentMoniker": "Services\\MLService.cs",
               "ToolTip": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Services\\MLService.cs",
               "RelativeToolTip": "Services\\MLService.cs",
-              "ViewState": "AgIAAK8AAAAAAAAAAAAwwCwBAAABAAAAAAAAAA==",
+              "ViewState": "AgIAACIBAAAAAAAAAAAAwBwAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T20:42:17.343Z",
+              "WhenOpened": "2025-11-05T22:24:39.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StatsController.cs",
+              "DocumentMoniker": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Controllers\\StatsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StatsController.cs",
+              "ToolTip": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Controllers\\StatsController.cs",
+              "RelativeToolTip": "Controllers\\StatsController.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAuwJwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T22:24:21.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ParfumController.cs",
+              "DocumentMoniker": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Controllers\\ParfumController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ParfumController.cs",
+              "ToolTip": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Controllers\\ParfumController.cs",
+              "RelativeToolTip": "Controllers\\ParfumController.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAowIgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T22:23:35.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IParfumService.cs",
+              "DocumentMoniker": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Services\\IParfumService.cs",
+              "RelativeDocumentMoniker": "Services\\IParfumService.cs",
+              "ToolTip": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Services\\IParfumService.cs",
+              "RelativeToolTip": "Services\\IParfumService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T22:23:26.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ParfumService.cs",
+              "DocumentMoniker": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Services\\ParfumService.cs",
+              "RelativeDocumentMoniker": "Services\\ParfumService.cs",
+              "ToolTip": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\Services\\ParfumService.cs",
+              "RelativeToolTip": "Services\\ParfumService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAuwF8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T22:22:42.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ParfumListDto.cs",
+              "DocumentMoniker": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\DTOs\\ParfumListDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ParfumListDto.cs",
+              "ToolTip": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\DTOs\\ParfumListDto.cs",
+              "RelativeToolTip": "DTOs\\ParfumListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T22:22:29.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ParfumDetailDto.cs",
+              "DocumentMoniker": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\DTOs\\ParfumDetailDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ParfumDetailDto.cs",
+              "ToolTip": "C:\\Users\\mayma\\Desktop\\IA learning\\MaymaSmartRecommender\\MaymaSmartRecommender\\DTOs\\ParfumDetailDto.cs",
+              "RelativeToolTip": "DTOs\\ParfumDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T22:22:05.178Z",
               "EditorCaption": ""
             }
           ]

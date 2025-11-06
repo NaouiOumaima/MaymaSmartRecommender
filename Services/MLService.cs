@@ -26,6 +26,7 @@ namespace MaymaSmartRecommender.Services
             Directory.CreateDirectory(Path.GetDirectoryName(_modelPath)!);
 
             LoadModel();
+            LoadRatingsFromCsv().Wait();
         }
 
         public async Task<bool> TrainModelAsync()
@@ -282,6 +283,59 @@ namespace MaymaSmartRecommender.Services
             else
             {
                 Console.WriteLine("ℹ️ Aucun modèle sauvegardé trouvé. Un entraînement sera nécessaire.");
+            }
+        }
+
+        private async Task LoadRatingsFromCsv()
+        {
+            var csvPath = Path.Combine(Directory.GetCurrentDirectory(), "MLModel", "Data", "ratings-training.csv");
+
+            if (!File.Exists(csvPath))
+            {
+                Console.WriteLine("❌ Fichier de données d'entraînement non trouvé");
+                return;
+            }
+
+            try
+            {
+                var ratings = new List<Rating>();
+                var lines = await File.ReadAllLinesAsync(csvPath);
+
+                // Sauter l'en-tête
+                foreach (var line in lines.Skip(1))
+                {
+                    var parts = line.Split(',');
+                    if (parts.Length == 3 && int.TryParse(parts[0], out _) && int.TryParse(parts[1], out _))
+                    {
+                        ratings.Add(new Rating
+                        {
+                            UserId = parts[0],
+                            ParfumId = parts[1],
+                            Note = float.Parse(parts[2]),
+                            DateRating = DateTime.UtcNow
+                        });
+                    }
+                }
+
+                if (ratings.Any())
+                {
+                    // Vérifier si des données existent déjà
+                    var existingCount = await _context.Ratings.Find(_ => true).CountDocumentsAsync();
+
+                    if (existingCount < 10) // Seulement si peu de données existent
+                    {
+                        await _context.Ratings.InsertManyAsync(ratings);
+                        Console.WriteLine($"✅ {ratings.Count} évaluations chargées depuis le CSV!");
+                    }
+                    else
+                    {
+                        Console.WriteLine($"ℹ️ Données existantes suffisantes ({existingCount} ratings)");
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"❌ Erreur chargement CSV: {ex.Message}");
             }
         }
     }
